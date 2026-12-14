@@ -1,6 +1,6 @@
 # Solerna — Backend
 
-Luxury men's watch store. This repository is the **backend**: a REST API for the React SPA ([AliWatch-temp](https://github.com/omadhalim/AliWatch-temp)) and a server-rendered admin panel.
+Luxury men's watch store. This repository is the **backend**: a REST API for the React SPA ([Solerna-temp](https://github.com/omadhalim/Solerna-temp)) and a server-rendered admin panel.
 
 Solerna continues the architecture of my earlier project **Burak** (restaurant), rebuilt for watches.
 
