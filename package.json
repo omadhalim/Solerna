@@ -1,5 +1,5 @@
 {
-  "name": "aliwatch",
+  "name": "solerna",
   "version": "1.0.0",
   "description": "Solerna - luxury men's watch store (backend)",
   "main": "src/server.ts",
