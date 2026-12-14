@@ -1,5 +1,5 @@
 /**
- * Fills the AliWatch database with the store admin, demo collectors and
+ * Fills the Solerna database with the store admin, demo collectors and
  * the men's watch catalogue. Safe to run again: existing watches are updated
  * by brand + name, nothing is duplicated.
  *
@@ -105,7 +105,7 @@ async function ensureAdmin() {
     memberPhone: "+82-10-0000-0001",
     memberPassword: await bcrypt.hash(password, await bcrypt.genSalt()),
     memberAddress: "Seoul, Gangnam-gu",
-    memberDesc: "AliWatch — luxury watches for modern gentlemen.",
+    memberDesc: "Solerna — luxury watches for modern gentlemen.",
   });
   console.log(`admin created: ${nick} (password saved in .env)`);
 }
